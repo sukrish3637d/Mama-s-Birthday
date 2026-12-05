@@ -5,25 +5,6 @@
 document.addEventListener("DOMContentLoaded", () => {
     const app = document.getElementById("app");
 
-    // Start background music seamlessly on first interaction anywhere
-    const tryStartMusic = () => {
-        if (typeof startBackgroundMusic === "function") {
-            startBackgroundMusic();
-        }
-        const audio = document.getElementById("background-music");
-        if (audio && !audio.paused) {
-            ["click", "touchstart", "pointerdown", "keydown"].forEach((evt) => {
-                window.removeEventListener(evt, tryStartMusic);
-                document.removeEventListener(evt, tryStartMusic);
-            });
-        }
-    };
-
-    ["click", "touchstart", "pointerdown", "keydown"].forEach((evt) => {
-        window.addEventListener(evt, tryStartMusic, { passive: true });
-        document.addEventListener(evt, tryStartMusic, { passive: true });
-    });
-
     // Check whether PIN gate is enabled in CONFIG
     if (CONFIG && CONFIG.enablePinGate) {
         app.innerHTML = `
@@ -75,7 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
             initializeScenes();
             handleFirstInteraction();
 
-            console.log("Birthday Surprise initialized for Mom ❤️");
+            console.log("Birthday Surprise initialized for Viddya ❤️");
         });
 
         pinInput.addEventListener("input", () => {
@@ -85,9 +66,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
         pinInput.focus();
     } else {
-        // Direct seamless access for Mom
+        // Direct seamless access for Viddya
         document.body.classList.add("app-unlocked");
         initializeScenes();
-        console.log("Birthday Surprise initialized for Mom ❤️");
+        console.log("Birthday Surprise initialized for Viddya ❤️");
     }
 });

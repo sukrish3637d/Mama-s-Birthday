@@ -299,57 +299,34 @@
 @keyframes balloonRise {
 
     0% {
-
-        bottom: -180px;
-
-        transform:
-            translateX(0)
-            rotate(var(--rotation));
-
+        transform: translate3d(0, 0, 0) rotate(var(--rotation));
         opacity: 0;
-
     }
-
 
     8% {
-
-        opacity: 1;
-
+        opacity: 0.96;
     }
 
+    25% {
+        transform: translate3d(16px, -35vh, 0) rotate(calc(var(--rotation) + 3deg));
+    }
 
     50% {
-
-        transform:
-            translateX(20px)
-            rotate(
-                calc(var(--rotation) + 4deg)
-            );
-
+        transform: translate3d(-14px, -70vh, 0) rotate(calc(var(--rotation) - 3deg));
     }
-
 
     75% {
-
-        transform:
-            translateX(-20px)
-            rotate(
-                calc(var(--rotation) - 4deg)
-            );
-
+        transform: translate3d(14px, -105vh, 0) rotate(calc(var(--rotation) + 2deg));
+        opacity: 0.96;
     }
 
+    94% {
+        opacity: 0.92;
+    }
 
     100% {
-
-        bottom: 115vh;
-
-        transform:
-            translateX(10px)
-            rotate(var(--rotation));
-
-        opacity: 0.95;
-
+        transform: translate3d(-8px, -140vh, 0) rotate(var(--rotation));
+        opacity: 0;
     }
 
 }

@@ -1,8 +1,7 @@
 // ============================================
-// BIRTHDAY SURPRISE — MOM'S SPECIAL EDITION
+// BIRTHDAY SURPRISE — VIDDYA'S SPECIAL EDITION
 // ============================================
 // Personalize this file with your own messages, names, and memories.
-// Clear placeholders like [MOM'S NAME] and [YOUR NAME] are provided below.
 
 const CONFIG = {
 
@@ -10,23 +9,75 @@ const CONFIG = {
     // PERSONALIZATION & SETTINGS
     // ========================================
 
-    // Name or title for your mother (e.g. "Mom", "Maa", "Amma", or "[MOM'S NAME]")
-    recipient: "Mom",
-
-    // Specific name for mom
-    momName: "Jyoti Devi",
-
-    // Your name as her child
-    sender: "Abhishek Kumar",
+    recipient: "Viddya",
+    boyfiee: "Krish",
+    sender: "Krish",
 
     // Path to the background music file
-    // Configured to your song file in the music folder (trimmed)
     musicPath: "music/birthday-special.mp3",
 
-    // Optional PIN gate (disabled by default so Mom goes straight to her surprise)
-    // Set to true if you want to require a secret code to open the site.
+    // Optional PIN gate
     enablePinGate: false,
-    accessPin: "MOM",
+    accessPin: "VIDDYA",
+
+
+    // ========================================
+    // 0. ROMANTIC INTRO SCENE (COVER SCREEN)
+    // ========================================
+
+    intro: {
+
+        tag: "Made with love across the miles 💌",
+
+        title: "Happy Birthday",
+
+        highlightName: "Viddya!",
+
+        buttonText: "Click here babe 💕",
+
+        createdByHtml: 'This website was created by <span class="highlight-text">Viddya</span>\'s <span class="highlight-role">boyfiee</span>, <span class="highlight-name">Krish</span>. 🧸💖',
+
+        postdataHtml: '<span class="postdata-tag">Postdata:</span> I know <span class="highlight-distance">distance</span> is hard, but I hope this makes you feel a little closer to me. 💌✈️'
+
+    },
+
+
+    // ========================================
+    // 0.5. LDR LIVE COUNTER CLOCK SCENE
+    // ========================================
+
+    timeCounter: {
+
+        salutation: "Dear Tutu,",
+
+        proposalDate: "2026-07-22T03:42:00",
+
+        paragraphs: [
+            'Wish I could count the kisses I\'ve given you, just to make sure they are <span class="clock-highlight">endless</span>.',
+            'I want to wish you the happiest birthday, you are my favorite person in the whole universe. 💕',
+            'Wish I could be there right now to <span class="clock-highlight">celebrate</span> with you,',
+            'Instead, I coded this <span class="clock-highlight-box">clock</span> that counts the days, hours, minutes, and seconds that have passed since <strong>22nd July at 3:42 AM</strong>—the magical night I proposed to you. 💍✨'
+        ],
+
+        stopButtonText: "Stop ⏸️",
+
+        stopHint: "Babe, click the button 'stop' and see what happens ✨",
+
+        reveal: {
+
+            heading: "tutu uper dekho time ruk gaya.....us din bhi aise hi ruka tha... 🤍",
+
+            lines: [
+                "22nd July at 3:42 AM when I asked you to be mine.",
+                "That night was the best moment of my life, Tutu. Distance can keep us apart today, but my heart is always right beside you, holding your hand.",
+                "Happy Birthday, my future everything. ❤️"
+            ],
+
+            continueText: "Step into Your Birthday Celebration 🎂 →"
+
+        }
+
+    },
 
 
     // ========================================
@@ -41,13 +92,13 @@ const CONFIG = {
 
         heading: "The Most Special Person in My Life ❤️",
 
-        photo: "images/mom-main.jpg",
+        photo: "images/tutu-main.jpg?v=2",
 
-        photoAlt: "My beautiful mom on her birthday",
+        photoAlt: "My beautiful Cutie Pie on her birthday",
 
         title: "A Little Surprise for the Most Special Person in My Life ❤️",
 
-        subtitle: "Happy Birthday, Mom ✨",
+        subtitle: "Happy Birthday, Cutie Pie ✨",
 
         continueText: "Open My Surprise 🌸"
 
@@ -60,20 +111,20 @@ const CONFIG = {
 
     welcomeMessage: {
 
-        emoji: "💖",
+        emoji: "💌",
 
-        title: "To My Dearest Mom",
+        title: "To My Dearest Viddya 🤍",
 
-        subtitle: "The heart and soul of our family",
+        subtitle: "The girl who owns my entire universe ✨",
 
         text: [
-            "To the world, you may just be one person, but to me, you are my entire world. ❤️",
-            "Every single day, you shower me with endless love, patience, and warmth without ever asking for anything in return.",
-            "Today is your special day—a day to celebrate the incredible, selfless, and beautiful woman you are.",
-            "I have prepared this little surprise straight from my heart. Click below when you are ready to begin! ✨"
+            "To the world, today is just another date, but to me, it is the most sacred day of the year—because today, the girl who became my entire world was born. 🌍❤️",
+            "I wish more than anything that I could pull you into the tightest hug right now, look into those pretty eyes behind your glasses, and tell you face-to-face just how crazy in love with you I am. Miles can keep us in different cities today, but not a single inch of distance can ever touch what we have in our hearts. 🫂✈️",
+            "Thank you for being my sweetest late-night smile, my safest home, and the brightest part of every single day. Loving you has been the easiest and most beautiful thing I've ever done in my life. 🌷",
+            "I built this entire surprise world just for you, coded with every single beat of my heart. Now take my hand... let's continue your celebration, my birthday girl. 💍✨"
         ],
 
-        continueText: "Continue ✨"
+        continueText: "Step Deeper Into My Heart 💖"
 
     },
 
@@ -88,27 +139,62 @@ const CONFIG = {
 
         title: "Are you ready to see",
 
-        subtitle: "what I made for you, Mom? 🌸",
+        subtitle: "what I made for you, Tutu? 🌸",
 
         yesText: "❤️ Yes, absolutely!",
 
         noText: "💜 Not yet",
 
         teaserMessages: [
-            "अरे मम्मी, ये क्या! 😂",
-            "नहीं चलेगा, मम्मी जी! 😜",
-            "मुझे पकड़कर दिखाओ! 🏃‍♂️",
-            "बस Yes दबा दो ना! 🥹❤️",
-            "मम्मी, इतना भी क्या सोचना! 😂💕",
-            "No का तो option ही नहीं है मम्मी! 🙈🌸"
+            "Aise kaise 'Not yet', Tutu! 😂",
+            "No dabana strictly forbidden hai madam ji! 😜",
+            "Pakad ke dikhao mujhe agar dum hai! 🏃‍♂️💨",
+            "Seedhe Yes daba do na meri jaan! 🥹❤️",
+            "Itne nakhre kyu, meri cute si Tutu? 😂💕",
+            "No ka option toh maine code hi nahi kiya! 🙈💍",
+            "Boyfiee ki mehnat hai, Yes toh dabana hi padega! 🥺💖"
         ]
 
     },
 
 
     // ========================================
-    // 4. LIGHTS / NIGHT-SKY SCENE
+    // 4. HEARTBEAT SYNC / NIGHT-SKY SCENE
     // ========================================
+
+    heartbeat: {
+
+        moon: "🌙",
+
+        badge: "Across The Miles ✈️❤️",
+
+        title: "One Rhythm Across The Miles",
+
+        salutation: "People say distance separates two people... but they don't know that every breath I take has your name on it. 🤍",
+
+        instruction: "Hold your thumb here, Tutu... feel my heart.",
+
+        krishLabel: "Krish's Heart 🫀",
+
+        tutuLabel: "Tutu's Heart 🤍",
+
+        baseBpm: 74,
+
+        peakBpm: 114,
+
+        flirtyNote: "Dekho... my heart always beats faster the moment you touch me 🥺❤️",
+
+        syncedTitle: "Synchronized 🤍",
+
+        syncedLines: [
+            "Miles can keep our hands apart tonight, my cutie pie...",
+            "but you and I live under the exact same rhythm.",
+            "This heart beats only because you are in it. 💍🤍"
+        ],
+
+        continueText: "Step Into Your Celebration, My Birthday Girl 🎂✨"
+
+    },
 
     lights: {
 
@@ -129,19 +215,19 @@ const CONFIG = {
 
     celebration: {
 
-        afterLightsText: "Much better... ❤️ But something is missing. Will you help me decorate, Mom?",
+        afterLightsText: "Our hearts are synced... ❤️ Now let's fill your special night with pure magic, Tutu! 🌸",
 
-        decorateText: "🎀 Decorate"
+        decorateText: "🎀 Decorate With Me"
 
     },
 
     decorations: {
 
-        completeMessage: "It looks as beautiful as your heart, Mom! 🌸",
+        completeMessage: "It looks as magical and beautiful as you, Tutu! 🌸✨",
 
-        nextMessage: "Now let's release the celebration balloons! 🎈",
+        nextMessage: "I tied my favorite promises & thoughts of you to these balloons... 🎈💌",
 
-        balloonButtonText: "🎈 Fly Balloons"
+        balloonButtonText: "🎈 Pop My Love Balloons"
 
     },
 
@@ -149,11 +235,50 @@ const CONFIG = {
 
         count: 26,
 
-        title: "🎉 HAPPY BIRTHDAY, MOM! 🎉",
+        title: "🎉 HAPPY BIRTHDAY, LOVE! 🎉",
 
-        subtitle: "Wishing the sweetest, most wonderful mother a magical day full of joy! ❤️",
+        subtitle: "My whole heart belongs to you, today and every birthday to come. ❤️✨",
 
-        cakeButtonText: "🎂 Let's celebrate"
+        cakeButtonText: "🎂 Let's Cut Your Cake",
+
+        promptTitle: "My Unsaid Wishes & Promises For You 🎈💌",
+
+        promptSubtitle: "Pop each balloon to read what's inside my heart, Tutu 🤍",
+
+        goldenLabel: "Open Last 💛",
+
+        loveNotes: [
+            {
+                emoji: "🤍",
+                tag: "The Beginning",
+                text: "22nd July, 3:42 AM — the exact minute my life got its favorite forever. 🤍"
+            },
+            {
+                emoji: "🤓",
+                tag: "Your Smile",
+                text: "My favorite view in the entire world is your cute smile behind those glasses. 🤓❤️"
+            },
+            {
+                emoji: "🫂",
+                tag: "My First Promise",
+                text: "First thing I'm doing when this distance ends: pulling you into a hug and never letting go. 🫂✈️"
+            },
+            {
+                emoji: "🌙",
+                tag: "Late Nights",
+                text: "Every 3 AM call, every sleepy 'hmm', every laugh with you is my safest place. 🌙✨"
+            },
+            {
+                emoji: "💕",
+                tag: "Always Yours",
+                text: "No matter how busy or tired I am, you will always be my first priority, Cutie Pie. 💕"
+            },
+            {
+                emoji: "💍",
+                tag: "Our Future",
+                text: "One day we won't celebrate through screens—I'll be right next to you, holding your hand. 💍🎂"
+            }
+        ]
 
     },
 
@@ -164,7 +289,7 @@ const CONFIG = {
 
     cake: {
 
-        title: "Make a wish and cut the cake, Mom! 🎂",
+        title: "Make a wish and cut the cake, Darling! 🎂",
 
         buttonText: "🔪 Cut Cake",
 
@@ -173,6 +298,25 @@ const CONFIG = {
         nextMessage: "Wait... there is one more special surprise waiting for you 🎁",
 
         giftButtonText: "🎁 One More Surprise"
+
+    },
+
+
+    // ========================================
+    // 6.5. SPECIAL VIDEO SCENE
+    // ========================================
+
+    video: {
+
+        tag: "Made Just For You 🎥❤️",
+
+        title: "A Little Video For My Birthday Girl 💕",
+
+        subtitle: "Watch this with all my heart, Tutu ✨",
+
+        src: "videos/tutu-surprise.mp4",
+
+        continueText: "Open Your Special Gift 🎁"
 
     },
 
@@ -187,7 +331,7 @@ const CONFIG = {
 
         buttonText: "🎁 Open It",
 
-        finalMessage: "There is something written straight from my heart that I want you to read... 💌",
+        finalMessage: "Before anything else, Cutu... there is a letter written straight from my heart that I want you to read. 💌",
 
         continueText: "Read My Letter 💌"
 
@@ -198,63 +342,58 @@ const CONFIG = {
     // 8. HEARTFELT LETTER SCENE (TYPEWRITER)
     // ========================================
 
-    letterContinueText: "चलो, यादों की गलियों में चलते हैं 🌸 →",
+    letterContinueText: "Step Into Our Sweetest Memories 🌸 →",
 
     letter: [
 
         {
             type: "heading",
-            text: "मेरी प्यारी मम्मी, ज्योति देवी जी ❤️🌸"
+            text: "To My Forever Girl, Meri Pyari Viddya 🤍🌸"
         },
 
         {
             type: "paragraph",
-            text: "जन्मदिन की ढेर सारी बधाइयाँ, मम्मी! 🎂❤️"
+            text: "Happy Birthday to the girl who didn't just walk into my life... she gently became the entire meaning of it. 🎂❤️"
         },
 
         {
             type: "paragraph",
-            text: "आप दुनिया की सबसे प्यारी, सबसे caring और सबसे शानदार मम्मी हो! 🥰"
+            text: "Kabhi kabhi sochta hu us raat ke baare mein — 22nd July at 3:42 AM. While the whole world was fast asleep, my heart was racing with the bravest question I ever asked you. And the second you became mine, time genuinely stood still for me. That single night changed my whole life forever, Tutu. 🌙✨"
         },
 
         {
             type: "paragraph",
-            text: "मैं भले ही हर दिन आपको बोलकर न बताऊँ, लेकिन आपकी हर छोटी-बड़ी चीज़ की मुझे कद्र है। मेरे लिए आपका प्यार, आपकी चिंता, आपके हाथ का खाना और आपकी प्यारी-सी डाँट — सब बहुत खास हैं। 😄❤️"
+            text: "Today is your birthday, and honestly, the only thing hurting my heart is that I am not standing right in front of you. Main bas yahi chahta tha ki is waqt tumhare paas hota — pulling you into the tightest hug, tucking your hair behind your ear, looking into those pretty eyes behind your glasses, and whispering 'Happy Birthday, meri jaan' face-to-face. 🫂✈️"
         },
 
         {
             type: "paragraph",
-            text: "वैसे मम्मी, आपकी एक बात तो माननी पड़ेगी… आप बिना कुछ कहे भी समझ जाती हो कि आपके बेटे के दिमाग में क्या चल रहा है! 😂 आपके सामने तो मेरी सारी चालाकियाँ फेल हो जाती हैं। लगता है मम्मियों के पास कोई अलग ही जासूसी शक्ति होती है! 🕵️‍♀️🤣"
+            text: "Par jaanti ho? Even when cities and kilometers stretch between us, not a single day feels like I'm truly far from you. Because in every morning thought, every quiet pause in my day, and every late-night call where neither of us wants to hang up first — you are right here with me, beating inside my chest. 💓"
         },
 
         {
             type: "paragraph",
-            text: "जब भी मैं परेशान होता हूँ, आपका साथ मुझे हिम्मत देता है। आप मेरी छोटी-सी सफलता पर भी खुश हो जाती हो और मुश्किल समय में हमेशा मेरे साथ खड़ी रहती हो। मेरे लिए आप सिर्फ मम्मी नहीं, मेरी सबसे बड़ी ताकत और मेरी दुनिया हो। ❤️"
+            text: "I adore everything about you, Viddya. Your soft laugh that instantly melts away my worst days, your cute little nakhre, the way you care so deeply, and the warmth you carry in your heart. Loving you never felt like effort — it feels like finally coming home. 🌷🤍"
         },
 
         {
             type: "paragraph",
-            text: "आपकी डाँट भी अनमोल है, आपका प्यार भी अनमोल है। बस मम्मी, जन्मदिन के दिन डाँट की छुट्टी मिल जाए तो मज़ा ही आ जाए! 😂🎁 लेकिन सच कहूँ, आपकी डाँट में भी मेरा भला ही छिपा होता है।"
+            text: "On your special day, my only dua for you is endless peace, unshakable happiness, and every single dream of yours coming true — one by one, with me cheering the loudest right beside you. Whenever life ever feels heavy, remember you never have to walk alone anymore. My hand is always wrapped around yours. 🤝💖"
         },
 
         {
             type: "paragraph",
-            text: "आज आपके जन्मदिन पर भगवान से यही प्रार्थना है कि आपको हमेशा अच्छी सेहत, ढेर सारी खुशियाँ, मन की शांति और लंबी उम्र मिले। आपकी जिंदगी हमेशा मुस्कुराहटों और प्यार से भरी रहे। 🙏🌷"
-        },
-
-        {
-            type: "paragraph",
-            text: "आप हमेशा ऐसे ही हँसती-मुस्कुराती रहो। आपकी हर इच्छा पूरी हो और आपके चेहरे की मुस्कान कभी कम न हो। आप दुनिया की सारी खुशियों की हकदार हो, मम्मी! 💖"
+            text: "Hold on just a little longer with me through this distance, cutie pie. Very soon, there won't be screens between us — only real mornings, real hugs, real birthday cakes together, and a lifetime of growing old hand in hand. 💍✨"
         },
 
         {
             type: "final",
-            text: "जन्मदिन मुबारक हो, मेरी प्यारी मम्मी ज्योति देवी! 🎂🌸✨"
+            text: "Happy Birthday, my heart, my peace, and my future everything — I love you beyond words, Tutu! 🎂❤️✨"
         },
 
         {
             type: "signature",
-            text: "आपसे बहुत सारा प्यार, ढेर सारा सम्मान और अनगिनत झप्पियाँ! 🤗❤️\n\nआपका प्यारा बेटा,\nअभिषेक कुमार ❤️"
+            text: "Sending you a thousand forehead kisses and all of my heart tonight. 🤍💋\n\nYours today, tomorrow, and forever,\nYour Boyfiee, Krish ❤️"
         }
 
     ],
@@ -266,62 +405,92 @@ const CONFIG = {
 
     gallery: {
 
-        tag: "🌸 A Walk Down Memory Lane",
+        tag: "🌸 Our Sweetest Moments",
 
-        title: "Cherished Memories With You ❤️",
+        title: "Every Smile of Yours, Cutu ❤️",
 
-        subtitle: "Every picture holds a thousand moments of warmth and love.",
+        subtitle: "Every call, every silly face, and every moment with you is my favorite memory.",
 
         photos: [
             {
-                src: "images/mom-memory-1.jpg",
-                alt: "Mom holding baby dressed as Little Krishna",
-                caption: "Precious memories with you ❤️"
+                src: "images/tutu-memory-1.jpg",
+                alt: "Tutu smiling close-up in glasses",
+                caption: "That goofy close-up smile that makes my whole day brighter 😂❤️"
             },
             {
-                src: "images/mom-memory-2.jpg",
-                alt: "Childhood memory of Mom holding child's hand by the garden gate",
-                caption: "You have held my hand through every step of life."
+                src: "images/tutu-memory-2.jpg",
+                alt: "Tutu making a cute pouty face",
+                caption: "Cutest little pouts and silly faces — only for me 😜💕"
             },
             {
-                src: "images/mom-memory-3.jpg",
-                alt: "Childhood family photo with Mom, Dad, and children",
-                caption: "The heart and soul of our family. 🌸"
+                src: "images/tutu-memory-3.jpg",
+                alt: "Funny video call filter with Krish and Tutu",
+                caption: "Our hilarious video call filters & nonstop laughs together 🤣✨"
             },
             {
-                src: "images/mom-memory-4.jpg",
-                alt: "Vintage portrait of Mom in young age",
-                caption: "Always as graceful, gentle, and beautiful as ever. ✨"
+                src: "images/tutu-memory-4.jpg",
+                alt: "Tutu making a cute grumpy face in glasses",
+                caption: "Even your cute little grumpy face is my favorite view 🥹❤️"
             },
             {
-                src: "images/mom-memory-5.jpg",
-                alt: "Outdoor selfie with Mom smiling",
-                caption: "Every moment with you is special."
+                src: "images/tutu-memory-5.jpg",
+                alt: "Tutu laughing warmly on video call with Krish",
+                caption: "The purest smile in the universe — lighting up my screen and my heart 💖"
             },
             {
-                src: "images/mom-memory-6.jpg",
-                alt: "Outdoor scenic photo of Mom with her children in front of hills",
-                caption: "Together with you is our favorite place to be. 💖"
+                src: "images/tutu-memory-6.jpg",
+                alt: "Tutu resting her cheek on her hand during a video call",
+                caption: "Hours on video call, yet I still never want to hang up 🫂📞"
             },
             {
-                src: "images/mom-memory-7.jpg",
-                alt: "Birthday celebration photo with Mom",
-                caption: "Celebrating your warmth, your smile, and your endless love. 🎂"
+                src: "images/tutu-memory-7.jpg",
+                alt: "Tutu cozy in a hoodie smiling with both hands on her cheeks",
+                caption: "My favorite cozy cutie pie — miles apart, still right in my heart 🤍✨"
             },
             {
-                src: "images/mom-memory-8.jpg",
-                alt: "Playful candid photo of Mom and daughter",
-                caption: "Your smile brings endless sunshine into our home. 🌷"
+                src: "images/tutu-memory-8.jpg",
+                alt: "Candid photo of Tutu focused in a mustard yellow top",
+                caption: "So focused and adorable — I fall for every little moment of yours 🌸💛"
             },
             {
-                src: "images/mom-memory-9.jpg",
-                alt: "Family selfie at home with Mom",
-                caption: "Thank you for always being there for all of us."
+                src: "images/tutu-memory-9.jpg",
+                alt: "Tutu squishing her cheeks in a cozy hoodie on video call",
+                caption: "Squishiest cheeks on video call — how can someone be this cute? 🥺💕"
             },
             {
-                src: "images/mom-memory-10.jpg",
-                alt: "Candid resting moment with Mom",
-                caption: "Forever grateful for your warmth, hugs, and care. ❤️"
+                src: "images/tutu-memory-10.jpg",
+                alt: "Tutu making a half-heart and flying kiss in glasses",
+                caption: "Half-heart on your cheek and a kiss for me — stealing my heart every time 😘❤️"
+            },
+            {
+                src: "images/tutu-memory-11.jpg",
+                alt: "Tutu with puppy filter on video call with Krish",
+                caption: "Cutest puppy filter & our funniest late-night video calls 🐶✨"
+            },
+            {
+                src: "images/tutu-memory-12.jpg",
+                alt: "Tutu with a tiny bindi and glasses giving a sweet pout",
+                caption: "That tiny bindi and those glasses — literally breathtaking 🤍✨"
+            },
+            {
+                src: "images/tutu-memory-13.jpg",
+                alt: "Tutu in a daisy top blowing a kiss",
+                caption: "Sending virtual kisses across the miles until I get them for real 💋✈️"
+            },
+            {
+                src: "images/tutu-memory-14.jpg",
+                alt: "Soft candid close-up of Tutu in glasses",
+                caption: "My favorite face to wake up to and fall asleep looking at 🌙💖"
+            },
+            {
+                src: "images/tutu-final.jpg",
+                alt: "Tutu smiling in glasses",
+                caption: "Looking at you through my screen, wishing I could hug you right now 🧸❤️"
+            },
+            {
+                src: "images/tutu-main.jpg?v=2",
+                alt: "Tutu smiling in a red top",
+                caption: "My gorgeous birthday girl — forever my favorite person 🎂💖"
             }
         ],
 
@@ -336,18 +505,18 @@ const CONFIG = {
 
     final: {
 
-        photo: "images/mom-final.jpg",
+        photo: "images/tutu-final.jpg",
 
-        photoAlt: "My beautiful mom on her birthday",
+        photoAlt: "My beautiful Tutu on her birthday",
 
-        heading: "Happy Birthday, Mom ❤️",
+        heading: "Happy Birthday, Tutu ❤️",
 
         messages: [
-            "Thank you for your love, care, and everything you do for me.",
-            "I love you more than words can say."
+            "Thank you for coming into my life and making every moment so magical.",
+            "I love you more than words could ever explain."
         ],
 
-        signature: "With all my love,\nAbhishek Kumar ❤️",
+        signature: "With all my love,\nKrish ❤️",
 
         replayText: "↻ Replay the Surprise"
 
